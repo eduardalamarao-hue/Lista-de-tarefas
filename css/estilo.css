@@ -1,0 +1,151 @@
+/* Estilos principais da Lista de Tarefas */
+:root {
+  --roxo: #6651a8;
+  --roxo-escuro: #49377f;
+  --fundo: #f5f3fa;
+  --texto: #28243a;
+  --suave: #777287;
+  --branco: #ffffff;
+  --borda: #e6e1f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+  line-height: 1.5;
+}
+
+.container {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.cabecalho {
+  padding: 42px 0 50px;
+  color: var(--branco);
+  background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo));
+}
+
+.marca {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); }
+.subtitulo { margin: 8px 0 0; color: #eee9ff; }
+
+.principal {
+  display: grid;
+  gap: 22px;
+  margin-top: -24px;
+  margin-bottom: 48px;
+}
+
+.painel {
+  padding: 26px;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(44, 31, 80, 0.06);
+}
+
+h2 { margin: 0 0 18px; font-size: 1.25rem; }
+label { display: block; margin-bottom: 8px; font-weight: 600; }
+
+.linha-formulario {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #cfc8df;
+  border-radius: 9px;
+  font: inherit;
+}
+
+input:focus {
+  outline: 3px solid #e5defa;
+  border-color: var(--roxo);
+}
+
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  color: var(--branco);
+  background: var(--roxo);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover { background: var(--roxo-escuro); }
+button:focus-visible { outline: 3px solid #b8a8ec; outline-offset: 2px; }
+
+.mensagem { min-height: 22px; margin: 8px 0 0; color: var(--roxo-escuro); }
+
+.topo-lista {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.contador {
+  padding: 5px 10px;
+  color: var(--roxo-escuro);
+  background: #f0ecfa;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.lista-tarefas { display: grid; gap: 10px; padding: 0; margin: 0; list-style: none; }
+
+.item-tarefa {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+}
+
+.item-tarefa input { flex: 0 0 auto; width: 18px; height: 18px; accent-color: var(--roxo); }
+.item-tarefa span { flex: 1; overflow-wrap: anywhere; }
+.item-tarefa.concluida span { color: var(--suave); text-decoration: line-through; }
+
+.botao-excluir {
+  padding: 8px 11px;
+  background: #f8e9ed;
+  color: #a52d4a;
+  font-size: 0.88rem;
+}
+.botao-excluir:hover { background: #f1d5dd; }
+
+.lista-vazia { color: var(--suave); text-align: center; padding: 16px 0; }
+.botao-secundario {
+  margin-top: 18px;
+  color: var(--roxo-escuro);
+  background: #f0ecfa;
+}
+.botao-secundario:hover { background: #e5def7; }
+
+.rodape { padding: 20px 16px; color: var(--suave); text-align: center; font-size: 0.9rem; }
+
+@media (max-width: 560px) {
+  .cabecalho { padding: 32px 0 44px; }
+  .painel { padding: 20px; }
+  .linha-formulario { flex-direction: column; }
+  .linha-formulario button { width: 100%; }
+  .item-tarefa { gap: 8px; padding: 10px; }
+  .botao-excluir { padding: 8px; }
+}
