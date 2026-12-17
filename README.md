@@ -35,4 +35,3 @@ Quando o GitHub Pages publicar o site, coloque aqui o endereço gerado:
 
 ## Autoria
 Eduarda Garcia Lamarão  
-Curso Técnico em Informática para Internet — SENAI CEET Porto Velho
