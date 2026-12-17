@@ -31,7 +31,7 @@ Sistema web simples para organizar atividades do dia a dia. O usuário pode adic
 Depois de enviar os arquivos para um repositório público no GitHub, ative o GitHub Pages em **Settings > Pages**, selecionando **Deploy from a branch**, a branch `main` e a pasta `/ (root)`.
 
 Quando o GitHub Pages publicar o site, coloque aqui o endereço gerado:
-`https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
+https://github.com/eduardalamarao-hue/Lista-de-tarefas
 
 ## Autoria
 Eduarda Garcia Lamarão  
