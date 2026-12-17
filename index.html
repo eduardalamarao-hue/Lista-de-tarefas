@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Organize suas atividades com uma lista de tarefas simples.">
+  <title>Minha Lista de Tarefas</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container">
+      <p class="marca">ORGANIZA</p>
+      <h1>Minha lista de tarefas</h1>
+      <p class="subtitulo">Organize seu dia, uma tarefa de cada vez.</p>
+    </div>
+  </header>
+
+  <main class="container principal">
+    <section class="painel" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Adicionar tarefa</h2>
+      <form id="form-tarefa">
+        <label for="campo-tarefa">O que você precisa fazer?</label>
+        <div class="linha-formulario">
+          <input id="campo-tarefa" name="tarefa" type="text"
+                 placeholder="Ex.: estudar JavaScript" maxlength="100" required>
+          <button type="submit">Adicionar</button>
+        </div>
+        <p id="mensagem" class="mensagem" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="painel" aria-labelledby="titulo-lista">
+      <div class="topo-lista">
+        <h2 id="titulo-lista">Minhas atividades</h2>
+        <span id="contador" class="contador">0 tarefas</span>
+      </div>
+      <ul id="lista-tarefas" class="lista-tarefas"></ul>
+      <p id="lista-vazia" class="lista-vazia">Você ainda não adicionou tarefas.</p>
+      <button id="limpar-concluidas" class="botao-secundario" type="button">
+        Limpar tarefas concluídas
+      </button>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Projeto acadêmico — Curso Técnico em Informática para Internet</p>
+  </footer>
+</body>
+</html>
